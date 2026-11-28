@@ -1,0 +1,18 @@
+{
+  "modelo": "ResNet-18 (transfer learning)",
+  "clases": 40,
+  "imagenes_prueba": 600,
+  "accuracy_top1": 97.83,
+  "accuracy_top5": 100.0,
+  "precision_macro": 0.98,
+  "recall_macro": 0.978,
+  "f1_macro": 0.978,
+  "accuracy_entrenamiento": 99.96,
+  "accuracy_validacion": 98.17,
+  "accuracy_prueba": 97.83,
+  "latencia_gpu_ms": 4.3,
+  "latencia_cpu_ms": 62.5,
+  "parametros": 11197032,
+  "tamano_mb": 44.9,
+  "nota": "Medido en Google Colab (T4/CPU). Valores copiados del informe; actualizar si se reentrena."
+}
